@@ -60,13 +60,21 @@
 # print(len("pyhton"))
 
 #unboundlocalerror
-n=1 
-def f():
-    n=+1
-f()
+# n=1 
+# def f():
+#     n=+1
+# f()
 
-#nameerror
+# #nameerror
+# def f():
+#     global y
+#     y=5
+# f()
+# print(y)
+
+#syntaxerror (global)
 def f():
-    y=5
+    global a
+    print(a)
+a = 10 
 f()
-print(y)
