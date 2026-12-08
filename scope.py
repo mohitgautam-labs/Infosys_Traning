@@ -72,9 +72,10 @@
 # f()
 # print(y)
 
-#syntaxerror (global)
-def f():
-    global a
-    print(a)
-a = 10 
-f()
+# #syntaxerror (global)
+# def f():
+#     global a
+#     print(a)
+# a = 10 
+# f()
+
